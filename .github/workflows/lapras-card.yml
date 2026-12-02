@@ -14,7 +14,7 @@ jobs:
     name: LAPRAS Card
     runs-on: ubuntu-latest
     steps:
-      - uses: kawamataryo/lapras-card-readme@main
+      - uses: kawamataryo/lapras-card-readme@ade0e924c0ab08745fad19435907812a830d004f # main 2026-10-29
         with:
           SHARE_ID: 'CTV66SW'
           # 以下オプション
